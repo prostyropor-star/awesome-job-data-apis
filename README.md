@@ -63,6 +63,7 @@ Most tech companies host their careers page on an ATS that exposes a public JSON
 - [Career Site Jobs Scraper](https://apify.com/mistlike_potato/career-site-jobs-scraper): jobs from 34,000+ company boards on Greenhouse, Lever, Ashby, SmartRecruiters and more in one run, with an "only new jobs" mode.
 - [Remote Jobs Aggregator](https://apify.com/mistlike_potato/remote-jobs-aggregator): Remote OK, We Work Remotely, Himalayas and Remotive merged and deduplicated, with attribution fields.
 - [job-board-starter](https://github.com/prostyropor-star/job-board-starter): minimal Node script that turns job data into a static job board page.
+- [Alertadata Global Jobs API](https://apify.com/alertadata/global-ats-jobs-api): open job postings taken from employers' own career pages, refreshed daily, filterable by country, title, company and salary, with new and closed postings; first 10 records of every run free. [Custom alerts on request](https://alertadata.com/custom-alerts?ref=github-awesome-job-data-apis).
 
 ## Tips
 
